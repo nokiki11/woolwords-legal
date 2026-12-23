@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#CFD8FF">
+<title>Wool Words — 고객지원 · Support</title>
+<meta name="description" content="Wool Words Support, FAQ and Restore Purchases guide (한국어 · English)">
+<style>
+  :root{
+    --bg1:#CFD8FF; --bg2:#DCE3FF; --card:#FFFDF8;
+    --ink:#2E2A47; --muted:#6B6786; --accent:#7468E0; --accent-soft:#EEEBFF; --line:#E8E4F6;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; min-height:100vh; color:var(--ink);
+    background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 100%) fixed;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Segoe UI",Roboto,"Noto Sans KR",sans-serif;
+    font-size:16px; line-height:1.75;
+  }
+  a{color:var(--accent); word-break:break-word}
+  .wrap{max-width:720px; margin:0 auto; padding:28px 16px 56px}
+  header.brand{display:flex; align-items:center; gap:12px; padding:6px 8px 18px}
+  .logo{
+    width:44px; height:44px; border-radius:14px; flex:0 0 auto;
+    background:linear-gradient(135deg,#B9A8FF 0%,#FFB8D9 100%);
+    display:flex; align-items:center; justify-content:center;
+    font-size:23px; box-shadow:0 6px 16px rgba(116,104,224,.28);
+  }
+  .brand-name{font-size:19px; font-weight:800}
+  .brand-sub{font-size:13px; color:var(--muted); margin-top:-2px}
+  .card{
+    background:var(--card); border-radius:22px; padding:26px 22px;
+    box-shadow:0 10px 30px rgba(80,90,160,.14); margin-bottom:16px;
+  }
+  .langbar{display:flex; gap:8px; margin:0 0 14px; flex-wrap:wrap}
+  .langbar a{
+    text-decoration:none; font-size:14px; font-weight:700; color:var(--accent);
+    background:var(--accent-soft); padding:6px 14px; border-radius:999px;
+  }
+  h1{font-size:24px; line-height:1.35; margin:0 0 6px; letter-spacing:-.02em}
+  h2{font-size:19px; margin:0 0 12px; letter-spacing:-.01em; display:flex; align-items:center; gap:8px}
+  h2 .dot{width:8px; height:8px; border-radius:50%; background:#8FE0BC; flex:0 0 auto}
+  .tag{
+    display:inline-block; background:#E3F8EE; color:#1F8A62;
+    padding:2px 10px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:10px;
+  }
+  .contact-box{
+    background:linear-gradient(135deg,#F1EEFF 0%,#FFF3F9 100%);
+    border-radius:16px; padding:16px 16px; margin:12px 0 4px; text-align:center;
+  }
+  .contact-box .mail{font-size:18px; font-weight:800; letter-spacing:.01em}
+  .contact-box .hint{font-size:13px; color:var(--muted)}
+  ol{padding-left:22px; margin:6px 0 10px}
+  ol li{margin:6px 0}
+  .steps{list-style:none; padding:0; margin:10px 0 4px}
+  .steps li{
+    display:flex; gap:12px; align-items:flex-start; padding:10px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .steps li:last-child{border-bottom:0}
+  .num{
+    width:26px; height:26px; border-radius:50%; background:var(--accent); color:#fff;
+    font-size:14px; font-weight:800; display:flex; align-items:center; justify-content:center;
+    flex:0 0 auto; margin-top:2px;
+  }
+  .tip{
+    background:#F4F1FF; border:1px solid #DCD5FB; border-radius:14px;
+    padding:12px 14px; font-size:14px; color:#40386B; margin:12px 0 0;
+  }
+  details{
+    border:1px solid var(--line); border-radius:14px; padding:0 14px; margin-bottom:10px;
+    background:#fff;
+  }
+  details[open]{background:#FFFCF5}
+  summary{
+    cursor:pointer; font-weight:700; padding:13px 0; list-style:none;
+    display:flex; align-items:center; gap:8px; font-size:15.5px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋"; margin-left:auto; color:var(--accent); font-weight:700}
+  details[open] summary::after{content:"－"}
+  summary .ico{font-size:17px}
+  details .a{padding:0 0 14px; font-size:15px; color:#433E5C}
+  details .a p{margin:0 0 8px}
+  code{
+    background:#F1EEFB; border-radius:6px; padding:1px 6px; font-size:13px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; word-break:break-all;
+  }
+  .backlink{display:inline-block; margin-top:6px; font-size:14px; text-decoration:none; font-weight:700}
+  footer{text-align:center; color:var(--muted); font-size:13px; padding:6px 0 0}
+  footer a{color:var(--muted)}
+  @media (max-width:420px){
+    .card{padding:22px 16px; border-radius:18px}
+    h1{font-size:22px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand">
+    <div class="logo" aria-hidden="true">🧶</div>
+    <div>
+      <div class="brand-name">Wool Words</div>
+      <div class="brand-sub">Support · 고객지원 / FAQ</div>
+    </div>
+  </header>
+
+  <div class="langbar" aria-label="Language jump">
+    <a href="#support-ko">한국어</a>
+    <a href="#support-en">English</a>
+    <a href="index.html">← Home</a>
+  </div>
+
+  <!-- ============================ KOREAN ============================ -->
+  <article class="card" id="support-ko" lang="ko">
+    <span class="tag">고객지원</span>
+    <h1>도움이 필요하신가요?</h1>
+    <p>Wool Words를 이용해 주셔서 감사합니다. 자주 묻는 질문에서 해결책을 찾지 못하셨다면 언제든 이메일로 연락해 주세요.</p>
+
+    <div class="contact-box">
+      <div class="hint">이메일 문의</div>
+      <div class="mail"><a href="mailto:hinpi6501@gmail.com">hinpi6501@gmail.com</a></div>
+      <div class="hint">보통 1~2영업일 내에 답변드립니다.</div>
+    </div>
+    <p class="hint" style="font-size:13px;color:var(--muted);margin-top:8px">문의 시 함께 알려주시면 좋아요: 기기 기종(iPhone/Android), OS 버전, 앱 버전, 문제 화면 스크린샷</p>
+
+    <h2 style="margin-top:24px"><span class="dot"></span>구매 복원 안내 (Restore Purchases)</h2>
+    <p>기기를 바꾸거나 앱을 다시 설치했을 때, 이전에 구매한 <strong>광고 제거</strong> 또는 <strong>평생 패스</strong>를 무료로 되살릴 수 있어요.</p>
+    <ol class="steps">
+      <li><span class="num">1</span><div>구매할 때 사용한 <strong>Apple ID / Google 계정</strong>으로 기기에 로그인되어 있는지 확인해 주세요.</div></li>
+      <li><span class="num">2</span><div>인터넷(Wi-Fi 또는 모바일 데이터)에 연결되어 있는지 확인해 주세요.</div></li>
+      <li><span class="num">3</span><div>앱을 실행하고 <strong>홈 화면 오른쪽 위 설정(⚙️) → “구매 복원”</strong>을 탭하세요. 상점·평생 패스 화면 <strong>하단의 “구매 복원”</strong> 버튼으로도 복원할 수 있어요.</div></li>
+      <li><span class="num">4</span><div>잠시 후 구매한 혜택(광고 제거 · 평생 패스)이 다시 적용됩니다. 광고가 사라졌는지, 상점에 보유 배지가 표시되는지 확인해 주세요.</div></li>
+    </ol>
+    <div class="tip">
+      💡 <strong>복원이 안 되나요?</strong> 같은 스토어 계정인지 확인한 뒤 앱을 완전히 종료했다가 다시 실행해 보세요. 그래도 해결되지 않으면 구매 영수증(이메일)과 함께 위 이메일로 문의해 주세요.
+    </div>
+
+    <h2 style="margin-top:24px"><span class="dot"></span>자주 묻는 질문 (FAQ)</h2>
+
+    <details>
+      <summary><span class="ico">👤</span>로그인이나 회원가입을 꼭 해야 하나요?</summary>
+      <div class="a"><p>아니요. Wool Words는 <strong>로그인·회원가입이 필요 없어요.</strong> 진행 상황은 기기에만 저장됩니다.</p>
+      <p>단, 앱을 삭제하면 레벨 진행도와 학습 기록도 함께 사라지니 주의해 주세요.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">📶</span>인터넷 없이도 플레이할 수 있나요?</summary>
+      <div class="a"><p>네! 기본 레벨(Lv.1~24)은 앱에 내장되어 있어 <strong>오프라인에서도 바로 플레이</strong>할 수 있어요.</p>
+      <p>온라인일 때는 새 레벨·단어 등 추가 콘텐츠를 조용히 내려받습니다. 발음(MP3)은 처음 한 번 내려받은 뒤 오프라인에서도 재생됩니다.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💗</span>하트는 어떻게 충전되나요?</summary>
+      <div class="a"><p>하트는 최대 5개이며, <strong>약 20분에 1개</strong>씩 자동으로 회복됩니다.</p>
+      <p>레벨을 <strong>클리어할 때는 하트가 소모되지 않아요.</strong> 하트가 부족할 때는 복습 단어 3개를 맞히면 +1를 받을 수 있어요. 평생 패스 보유 시 하트는 무제한입니다.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">✍️</span>슬롯이 꽉 차서 실패했어요. 어떻게 다시 이어가나요?</summary>
+      <div class="a"><p>실패 화면에서 <strong>“3번 받아쓰고 계속하기”</strong>를 선택하면 광고 없이 <strong>무료로</strong> 이어서 플레이할 수 있어요. 단어와 뜻을 3번 받아쓰면서 저절로 외워집니다.</p>
+      <p>또는 보상형 광고를 보고 슬롯 +1을 열 수 있어요.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🔊</span>발음(소리)이 나오지 않아요.</summary>
+      <div class="a"><p>아래를 차례대로 확인해 주세요.</p>
+      <p>1) 기기의 미디어 음량이 0이 아닌지, 무음 모드가 아닌지 확인<br>
+      2) 앱 <strong>설정 → 발음(TTS) ON/OFF</strong>가 켜져 있는지 확인<br>
+      3) 단어 카드의 <strong>스피커 버튼</strong>을 탭하면 여성 → 남성 음성으로 2번 재생됩니다<br>
+      4) 처음 재생 시 인터넷 연결이 필요할 수 있습니다</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🏷️</span>단어 난이도(트랙)를 바꾸고 싶어요.</summary>
+      <div class="a"><p>홈 화면의 <strong>설정(⚙️) → 단어 트랙</strong>에서 <strong>입문(beginner) / 일상(daily) / 실전(advanced)</strong> 중 언제든 바꿀 수 있어요. 퍼즐 난이도는 별개로 Lv.1부터 천천히 올라갑니다.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🚫</span>광고를 없애고 싶어요.</summary>
+      <div class="a"><p>상점에서 <strong>광고 제거</strong> 또는 <strong>올인원 평생 패스</strong>를 구매하시면 됩니다. 두 상품 모두 <strong>한 번만 결제하는 일회성 결제</strong>이며, 구독이나 자동 갱신은 없습니다.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💰</span>환불은 어떻게 받나요?</summary>
+      <div class="a"><p>환불은 결제한 스토어에서 처리합니다. <strong>iPhone</strong>은 <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>, <strong>Android</strong>는 <a href="https://play.google.com/store/account" target="_blank" rel="noopener">Google Play 주문 내역</a>에서 신청할 수 있어요. 자세한 내용은 <a href="terms.html">이용약관</a>도 확인해 주세요.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💳</span>결제했는데 혜택이 적용되지 않았어요.</summary>
+      <div class="a"><p>앱을 다시 실행한 뒤 <strong>설정(⚙️) → 구매 복원</strong>을 눌러 주세요. 같은 Apple ID / Google 계정으로 로그인되어 있는지 꼭 확인해 주세요. 복원 후에도 적용되지 않으면 영수증과 함께 이메일로 문의해 주세요.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🔄</span>새 레벨은 언제 추가되나요?</summary>
+      <div class="a"><p>Lv.1~24 이후의 레벨은 앱 업데이트 없이 서버에서 추가됩니다. 앱을 다시 열 때 새 레벨이 있으면 자동으로 안내해 드려요. 추가 시기는 미리 공지 없이 변경될 수 있습니다.</p></div>
+    </details>
+
+    <a class="backlink" href="index.html">← 홈으로</a>
+  </article>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <article class="card" id="support-en" lang="en">
+    <span class="tag">Support</span>
+    <h1>Need a hand?</h1>
+    <p>Thanks for playing Wool Words. If the FAQ below doesn't solve it, email us any time.</p>
+
+    <div class="contact-box">
+      <div class="hint">Email support</div>
+      <div class="mail"><a href="mailto:hinpi6501@gmail.com">hinpi6501@gmail.com</a></div>
+      <div class="hint">We usually reply within 1–2 business days.</div>
+    </div>
+    <p style="font-size:13px;color:var(--muted);margin-top:8px">Helpful to include: device model (iPhone/Android), OS version, app version, and a screenshot of the issue.</p>
+
+    <h2 style="margin-top:24px"><span class="dot"></span>Restore Purchases guide</h2>
+    <p>If you changed devices or reinstalled the App, you can bring back your <strong>Remove Ads</strong> or <strong>Lifetime Pass</strong> purchase at no cost.</p>
+    <ol class="steps">
+      <li><span class="num">1</span><div>Make sure your device is signed in to the <strong>same Apple ID / Google account</strong> you used to purchase.</div></li>
+      <li><span class="num">2</span><div>Check that you are connected to the internet (Wi-Fi or mobile data).</div></li>
+      <li><span class="num">3</span><div>Open the App and tap <strong>Settings (⚙️) at the top-right of the Home screen → “Restore Purchases.”</strong> You can also use the <strong>“Restore Purchases”</strong> button at the bottom of the Shop / Lifetime Pass screen.</div></li>
+      <li><span class="num">4</span><div>After a moment your benefits (Remove Ads · Lifetime Pass) will be applied again. Check that ads disappeared and the owned badge appears in the Shop.</div></li>
+    </ol>
+    <div class="tip">
+      💡 <strong>Still not restored?</strong> Confirm the store account, fully close and relaunch the App, then try again. If it persists, email us with your purchase receipt.
+    </div>
+
+    <h2 style="margin-top:24px"><span class="dot"></span>Frequently asked questions</h2>
+
+    <details>
+      <summary><span class="ico">👤</span>Do I need to log in or sign up?</summary>
+      <div class="a"><p>No. <strong>Wool Words requires no login and no account.</strong> Your progress is stored only on your device.</p>
+      <p>Note: deleting the App also deletes your level progress and learning records.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">📶</span>Can I play offline?</summary>
+      <div class="a"><p>Yes! Levels 1–24 are built into the App, so you can <strong>play right away offline</strong>.</p>
+      <p>When online, the App quietly fetches new levels and words. Pronunciation MP3s play offline once they have been downloaded.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💗</span>How do hearts recharge?</summary>
+      <div class="a"><p>You can hold up to 5 hearts, and <strong>one heart refills about every 20 minutes</strong>.</p>
+      <p><strong>Clearing a level costs no hearts.</strong> When you're out, answer 3 review words correctly to get +1. Lifetime Pass holders have unlimited hearts.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">✍️</span>My tray was full and I failed. How do I continue?</summary>
+      <div class="a"><p>On the fail screen, choose <strong>“Write it 3 times”</strong> to continue <strong>for free</strong>, no ad needed. You'll trace the word and its meaning three times — and remember it on the way.</p>
+      <p>Or watch a rewarded ad to unlock +1 tray slot.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🔊</span>I can't hear the pronunciation.</summary>
+      <div class="a"><p>Please check these in order:</p>
+      <p>1) Media volume isn't at 0 and the device isn't on silent<br>
+      2) <strong>Settings → Pronunciation (TTS) ON/OFF</strong> is switched on<br>
+      3) Tap the <strong>speaker button</strong> on the word card — it plays the female voice, then the male voice<br>
+      4) The first playback may need an internet connection</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🏷️</span>How do I change my word track?</summary>
+      <div class="a"><p>Go to <strong>Settings (⚙️) → Word Track</strong> on the Home screen and pick <strong>Beginner / Daily / Advanced</strong> at any time. Puzzle difficulty is separate and always starts easy at Level 1.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🚫</span>How do I remove ads?</summary>
+      <div class="a"><p>Buy <strong>Remove Ads</strong> or the <strong>All-in-One Lifetime Pass</strong> in the Shop. Both are <strong>one-time purchases</strong> — no subscription, no auto-renewal.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💰</span>How do refunds work?</summary>
+      <div class="a"><p>Refunds are handled by the store where you paid. On <strong>iPhone</strong>, use <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. On <strong>Android</strong>, use <a href="https://play.google.com/store/account" target="_blank" rel="noopener">Google Play order history</a>. See also our <a href="terms.html">Terms of Service</a>.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">💳</span>I purchased, but the benefit isn't showing.</summary>
+      <div class="a"><p>Relaunch the App, then tap <strong>Settings (⚙️) → Restore Purchases</strong>. Confirm you're signed in to the same Apple ID / Google account. If it still doesn't apply, email us with your receipt.</p></div>
+    </details>
+
+    <details>
+      <summary><span class="ico">🔄</span>When are new levels added?</summary>
+      <div class="a"><p>Levels after 24 are delivered from the server without an app update. The App checks for new levels when you reopen it. Release timing may change without notice.</p></div>
+    </details>
+
+    <a class="backlink" href="index.html">← Back to home</a>
+  </article>
+
+  <footer>
+    © 2026 Wool Words · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="support.html">Support</a>
+  </footer>
+</div>
+</body>
+</html>
