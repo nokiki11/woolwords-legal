@@ -98,7 +98,7 @@
     <h2><span class="dot"></span>핵심 요약</h2>
     <ul>
       <li><strong>강제 로그인 없음.</strong> 회원가입·로그인·이메일 입력이 필요 없으며, 이름·전화번호 등 이용자를 직접 식별하는 정보를 수집하지 않습니다.</li>
-      <li><strong>진행 상황은 기기 안에만 저장.</strong> 레벨 진행도, 학습 단어, 코인·하트·부스터, 설정은 이용자의 기기 로컬 저장소에 저장되며 개발자 서버로 전송되지 않습니다.</li>
+      <li><strong>진행 상황은 기기 안에만 저장.</strong> 레벨 진행도, 학습 단어, 코인·하트·부스터, 설정은 이용자의 기기 로컬 저장소에 저장됩니다. 내 단어장 발음 생성에 선택한 단어만 아래 설명에 따라 전송됩니다.</li>
       <li><strong>광고(선택).</strong> 무료 이용자는 Google AdMob 광고 SDK를 통해 전면·보상형 광고를 볼 수 있습니다. 동의한 경우에만 개인화 광고가 표시됩니다.</li>
       <li><strong>일회성 결제.</strong> 구매 시 Apple App Store / Google Play Billing과 RevenueCat을 통해 결제가 검증됩니다. 구독은 없으며 자동 결제가 발생하지 않습니다.</li>
       <li><strong>익명 분석(선택).</strong> 앱 개선을 위한 익명 이벤트 5종만 전송하도록 선택할 수 있습니다.</li>
@@ -109,7 +109,7 @@
     <table>
       <tr><th>항목</th><td>레벨 진행도(<code>unlockedLevel</code>, <code>bestStars</code>), 학습 단어 상태(<code>learnedWords</code>: <code>mastered</code>/<code>weak</code>), 코인·하트·부스터, 단어 트랙(<code>beginner</code>/<code>daily</code>/<code>advanced</code>), 언어 설정, 소리·발음(TTS) 설정, 구매 혜택 캐시</td></tr>
       <tr><th>저장 위치</th><td>이용자 기기의 로컬 저장소(localStorage / IndexedDB 등)</td></tr>
-      <tr><th>전송 여부</th><td>개발자 서버로 전송하지 않습니다. 앱을 삭제하면 함께 삭제됩니다.</td></tr>
+      <tr><th>전송 여부</th><td>진행 상황은 개발자 서버로 전송하지 않습니다. 내 단어장 발음 생성을 선택한 경우 해당 단어는 아래 설명에 따라 전송됩니다. 기기 저장 자료는 앱을 삭제하면 함께 삭제됩니다.</td></tr>
     </table>
 
     <h3>2) 광고 (Google AdMob SDK)</h3>
@@ -129,7 +129,10 @@
       <li>자세한 내용: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     </ul>
 
-    <h3>4) 선택적 익명 분석 이벤트</h3>
+    <h3>4) 내 단어장 발음 생성</h3>
+    <p>평생 패스 이용자가 내 단어장에 앱에 없는 단어를 저장하고 발음 생성을 사용할 때, 해당 단어의 텍스트와 언어·음성 선택 정보가 Cloudflare의 발음 서버를 거쳐 ElevenLabs로 전송됩니다. ElevenLabs는 이 정보를 음성 파일 생성에 사용합니다. 생성된 음성은 재사용을 위해 Cloudflare 서버에 보관되고 이용자의 기기에도 저장될 수 있습니다. 발음 서버를 사용하지 못하면 기기 음성으로 읽으며, 이 경우 ElevenLabs로 해당 단어를 전송하지 않습니다.</p>
+
+    <h3>5) 선택적 익명 분석 이벤트</h3>
     <p>서비스 개선을 위해 아래 5종의 이벤트만 <strong>익명으로</strong> 전송할 수 있습니다. 이름·이메일·기기 광고 식별자 등 개인을 식별할 수 있는 정보는 포함하지 않습니다.</p>
     <ul>
       <li><code>level_start</code> — 레벨 번호, 단어 트랙</li>
@@ -139,10 +142,10 @@
       <li><code>purchase</code> — 상품 ID, 구매 경로(어떤 화면에서 구매했는지)</li>
     </ul>
 
-    <h3>5) 원격 레벨·단어 업데이트(OTA)</h3>
+    <h3>6) 원격 레벨·단어 업데이트(OTA)</h3>
     <p>앱은 업데이트 없이 새 레벨과 단어를 받아올 수 있도록 실행 시 <code>https://cdn.woolwords.app/manifest.json</code> 등 정적 JSON 파일을 요청합니다. 이 요청에는 계정 정보가 포함되지 않으며, 접속 과정에서 IP 주소·앱 버전·요청 시각이 일반적인 서버 접속 기록으로 남을 수 있습니다. 네트워크에 연결되지 않았을 때는 앱에 내장된 레벨(Lv.1~24)으로 정상 동작합니다.</p>
 
-    <h3>6) 아동의 개인정보</h3>
+    <h3>7) 아동의 개인정보</h3>
     <p>앱은 계정을 만들지 않으며, 만 14세 미만(또는 거주 국가의 기준 연령 미만) 아동으로부터 고의로 개인정보를 수집하지 않습니다. 아동 이용자는 보호자의 동의를 받은 경우에만 결제할 수 있습니다. 아동의 개인정보가 수집된 사실을 알게 된 경우 즉시 삭제하겠습니다.</p>
 
     <h2><span class="dot"></span>2. 정보의 이용 목적</h2>
@@ -199,7 +202,7 @@
     <h2><span class="dot"></span>At a glance</h2>
     <ul>
       <li><strong>No forced login.</strong> You do not create an account or enter your name, email, or phone number.</li>
-      <li><strong>Your progress stays on your device.</strong> Level progress, learned words, coins, hearts, boosters, and settings are stored locally on your device and are not sent to our servers.</li>
+      <li><strong>Your progress stays on your device.</strong> Level progress, learned words, coins, hearts, boosters, and settings are stored locally. Only custom words selected for pronunciation generation are transmitted as described below.</li>
       <li><strong>Optional ads.</strong> Free users may see interstitial and rewarded ads through the Google AdMob SDK. Personalized ads are shown only with your consent.</li>
       <li><strong>One-time purchases only.</strong> Purchases are verified through Apple App Store / Google Play Billing and RevenueCat. There are no subscriptions and no automatic recurring charges.</li>
       <li><strong>Optional anonymous analytics.</strong> Up to five anonymous event types may be sent to help improve the App.</li>
@@ -210,7 +213,7 @@
     <table>
       <tr><th>Items</th><td>Level progress (<code>unlockedLevel</code>, <code>bestStars</code>), learned word status (<code>learnedWords</code>: <code>mastered</code>/<code>weak</code>), coins, hearts, boosters, word track (<code>beginner</code>/<code>daily</code>/<code>advanced</code>), language, sound and pronunciation (TTS) settings, and cached purchase entitlements</td></tr>
       <tr><th>Where</th><td>Local storage on your device (localStorage / IndexedDB)</td></tr>
-      <tr><th>Transmission</th><td>Not sent to our servers. Deleted when you delete the App.</td></tr>
+      <tr><th>Transmission</th><td>Progress is not sent to our servers. Custom words selected for pronunciation generation are transmitted as described below. Locally stored data is deleted when you delete the App.</td></tr>
     </table>
 
     <h3>2) Advertising (Google AdMob SDK)</h3>
@@ -230,7 +233,10 @@
       <li>Learn more: <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> · <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     </ul>
 
-    <h3>4) Optional anonymous analytics events</h3>
+    <h3>4) Custom word pronunciation generation</h3>
+    <p>When a Lifetime Pass user saves a custom word that is not built into the App and uses pronunciation generation, the word text, language, and voice choice are sent through a Cloudflare pronunciation server to ElevenLabs. ElevenLabs uses this information to generate audio. Generated audio may be cached on the Cloudflare server for reuse and stored on your device. If the pronunciation server is unavailable, the App uses the device voice and does not send that word to ElevenLabs.</p>
+
+    <h3>5) Optional anonymous analytics events</h3>
     <p>To improve the game, up to five event types may be sent <strong>anonymously</strong>. They never include your name, email, or advertising identifier.</p>
     <ul>
       <li><code>level_start</code> — level number, word track</li>
@@ -240,10 +246,10 @@
       <li><code>purchase</code> — product ID, purchase source screen</li>
     </ul>
 
-    <h3>5) Remote level and word updates (OTA)</h3>
+    <h3>6) Remote level and word updates (OTA)</h3>
     <p>So new levels and words can arrive without an app update, the App requests static JSON files such as <code>https://cdn.woolwords.app/manifest.json</code> at launch. These requests contain no account information; standard server logs may record your IP address, app version, and request time. Offline, the App runs normally with its built-in levels (Lv.1–24).</p>
 
-    <h3>6) Children's privacy</h3>
+    <h3>7) Children's privacy</h3>
     <p>The App does not create accounts and does not knowingly collect personal information from children under 13 (or the applicable age in your country). Purchases by children require a guardian's consent. If we learn that a child's personal information was collected, we will delete it promptly.</p>
 
     <h2><span class="dot"></span>2. How we use information</h2>
